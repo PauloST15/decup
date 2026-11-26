@@ -1,0 +1,12 @@
+Decup
+Copyright 2026 Paulo Zorzette (Upsell Studio)
+
+This product is licensed under the Apache License, Version 2.0.
+
+It downloads and uses third-party models at runtime (not included here):
+- CLIP ViT-L/14 (OpenAI), MIT License
+- Improved Aesthetic Predictor (Christoph Schuhmann), Apache License 2.0
+- MediaPipe Face Landmarker (Google), Apache License 2.0
+- YuNet face detector (OpenCV Zoo), MIT License
+- SFace face recognizer (OpenCV Zoo), Apache License 2.0
+See THIRD_PARTY.md for details and sources.

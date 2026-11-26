@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Downloaded models (fetched by `python -m decup.models`)
+models/
+
+# Runtime state of the launcher (logs, Edge app profile, recent jobs)
+estado/
+
+# Per-project work folders, in case a shoot is opened from inside the repo
+_Decup/
+Trabalho/
+
+# Icon build output (assets/gerar_icones.py)
+assets/_build/
+
+# Photos and sidecars must never be committed
+*.ARW
+*.arw
+*.CR2
+*.cr2
+*.CR3
+*.cr3
+*.NEF
+*.nef
+*.RAF
+*.raf
+*.DNG
+*.dng
+*.ORF
+*.orf
+*.RW2
+*.rw2
+*.jpg
+*.JPG
+*.jpeg
+*.JPEG
+*.tif
+*.TIF
+*.tiff
+*.TIFF
+*.heic
+*.HEIC
+*.xmp
+*.XMP
+*.xmp.bak*
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.log

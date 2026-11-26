@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Decup</title>
+<link rel="icon" href="/assets/logo-pequeno.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/app.css">
+<script type="module" src="/app.js"></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true">
+  <defs>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></symbol>
+    <symbol id="i-loupe" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/></symbol>
+    <symbol id="i-compare" viewBox="0 0 24 24"><rect x="3.5" y="5" width="7.5" height="14" rx="1.5"/><rect x="13" y="5" width="7.5" height="14" rx="1.5"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3.6l2.5 5.2 5.7.8-4.1 4 1 5.6L12 16.5l-5.1 2.7 1-5.6-4.1-4 5.7-.8z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-chosen" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M8.2 12.3l2.6 2.6 5-5.4"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-eye-closed" viewBox="0 0 24 24"><path d="M3 10c2.4 3 5.5 4.5 9 4.5s6.6-1.5 9-4.5"/><path d="M6.2 13l-1.7 2.4M12 14.5v3M17.8 13l1.7 2.4"/></symbol>
+    <symbol id="i-blur" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.6"/><circle cx="12" cy="12" r="8" stroke-dasharray="2.2 2.8"/></symbol>
+    <symbol id="i-stack" viewBox="0 0 24 24"><rect x="7" y="7" width="13" height="13" rx="2"/><path d="M4 16.5V6a2 2 0 012-2h10.5"/></symbol>
+    <symbol id="i-ban" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M6 18L18 6"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-undo" viewBox="0 0 24 24"><path d="M9 7L4.5 11.5 9 16"/><path d="M5 11.5h9.5a5 5 0 010 10H12"/></symbol>
+    <symbol id="i-export" viewBox="0 0 24 24"><path d="M12 15V4M7.5 8.5L12 4l4.5 4.5"/><path d="M5 13v5.5A1.5 1.5 0 006.5 20h11a1.5 1.5 0 001.5-1.5V13"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="11.5" height="11.5" rx="2"/><path d="M15.5 8.5V5.5A1.5 1.5 0 0014 4H5.5A1.5 1.5 0 004 5.5V14a1.5 1.5 0 001.5 1.5h3"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3.5 7.5A1.5 1.5 0 015 6h4.2l2 2.2H19a1.5 1.5 0 011.5 1.5v8.3A1.5 1.5 0 0119 19.5H5A1.5 1.5 0 013.5 18z"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"/></symbol>
+    <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M9.6 9.4a2.5 2.5 0 014.8 1c0 1.7-2.4 2.2-2.4 3.6"/><path d="M12 17.2v.1"/></symbol>
+    <symbol id="i-full" viewBox="0 0 24 24"><path d="M4 9V5.5A1.5 1.5 0 015.5 4H9M15 4h3.5A1.5 1.5 0 0120 5.5V9M20 15v3.5a1.5 1.5 0 01-1.5 1.5H15M9 20H5.5A1.5 1.5 0 014 18.5V15"/></symbol>
+    <symbol id="i-warn" viewBox="0 0 24 24"><path d="M12 4.5l8.5 15h-17z"/><path d="M12 10v4.2M12 16.9v.1"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3.5c.6 4.4 2.6 6.9 7.5 8.5-4.9 1.6-6.9 4.1-7.5 8.5-.6-4.4-2.6-6.9-7.5-8.5 4.9-1.6 6.9-4.1 7.5-8.5z"/></symbol>
+    <symbol id="i-dot" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2"/><circle cx="12" cy="12" r="8.5"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="M14.5 6l-6 6 6 6"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="M9.5 6l6 6-6 6"/></symbol>
+    <symbol id="i-face" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M9 10.2v.1M15 10.2v.1M8.8 14.3c1.8 1.9 4.6 1.9 6.4 0"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11l8-6.5 8 6.5"/><path d="M6 9.5V19.5h12V9.5"/></symbol>
+    <symbol id="i-all" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="14" rx="2"/><path d="M4 15l4.5-4.5 3.5 3.5 2.5-2.5L20 17"/></symbol>
+  </defs>
+</svg>
+
+<div id="app" data-view="boot">
+  <header class="topbar">
+    <div class="brand">
+      <button class="brand-btn" id="btn-home" title="Projetos (voltar à tela inicial)">
+        <img class="brand-logo" src="/assets/logo-pequeno.svg" alt="" width="22" height="22">
+        <span class="brand-name">Decup</span>
+      </button>
+      <span class="proj" id="proj-name"></span>
+      <span class="tag tag-fixture" id="tag-fixture" hidden>banco de teste</span>
+    </div>
+    <nav class="views" aria-label="Modo de visão">
+      <button class="seg" data-view-btn="grid" title="Grade (Esc)"><svg><use href="#i-grid"/></svg><span>Grade</span></button>
+      <button class="seg" data-view-btn="loupe" title="Lupa (Enter ou L)"><svg><use href="#i-loupe"/></svg><span>Lupa</span></button>
+      <button class="seg" data-view-btn="compare" title="Comparar (C)"><svg><use href="#i-compare"/></svg><span>Comparar</span></button>
+    </nav>
+    <div class="actions">
+      <form class="target" id="form-target" title="Recalcula Destaques e Selecionadas para ficarem perto desta porcentagem das fotos">
+        <label for="inp-target">Selecionar</label>
+        <input id="inp-target" type="number" min="1" max="100" step="1" value="25" inputmode="numeric">
+        <span class="pct">%</span>
+        <button type="submit" class="btn btn-quiet" id="btn-target">Aplicar</button>
+      </form>
+      <button class="btn btn-quiet" id="btn-undo" title="Desfazer (Ctrl+Z)"><svg><use href="#i-undo"/></svg><span>Desfazer</span></button>
+      <button class="btn" id="btn-copy" title="Copiar as fotos escolhidas para outra pasta"><svg><use href="#i-copy"/></svg><span>Copiar escolhidas</span></button>
+      <button class="btn btn-primary" id="btn-xmp" title="Gravar estrelas, cor e palavra-chave em XMP ao lado dos RAW"><svg><use href="#i-export"/></svg><span>Exportar XMP</span></button>
+      <button class="icon-btn" id="btn-help" title="Atalhos (?)" aria-label="Atalhos do teclado"><svg><use href="#i-help"/></svg></button>
+    </div>
+  </header>
+
+  <aside class="sidebar" aria-label="Categorias e filtros">
+    <div class="side-sec">
+      <h2 class="side-h">Categorias</h2>
+      <ul class="cats" id="cats" aria-label="Categorias"></ul>
+    </div>
+    <div class="side-sec">
+      <h2 class="side-h">Estrelas <span class="side-hint">no mínimo</span></h2>
+      <div class="stars-filter" id="stars-filter" role="group" aria-label="Filtro por estrelas"></div>
+    </div>
+    <div class="side-sec">
+      <h2 class="side-h">Cor</h2>
+      <div class="label-filter" id="label-filter" role="group" aria-label="Filtro por cor"></div>
+    </div>
+    <div class="side-sec side-opts">
+      <label class="switch"><input type="checkbox" id="opt-stacks" checked><span class="sw"></span><span>Empilhar duplicadas</span></label>
+      <label class="range"><span>Tamanho</span><input type="range" id="opt-size" min="120" max="360" step="10" value="200" aria-label="Tamanho das miniaturas"></label>
+      <button class="link-btn" id="btn-clear-filters" hidden>Limpar filtros</button>
+    </div>
+  </aside>
+
+  <main class="stage">
+    <section class="view view-grid" id="view-grid" aria-label="Grade de fotos">
+      <div class="strip" id="strip" title="Linha do tempo da sessão: clique para ir">
+        <canvas id="strip-canvas"></canvas>
+        <div class="strip-tip" id="strip-tip" hidden></div>
+      </div>
+      <div class="grid-scroll" id="grid-scroll" tabindex="-1">
+        <div class="grid-sizer" id="grid-sizer"></div>
+        <div class="grid-empty" id="grid-empty" hidden></div>
+      </div>
+    </section>
+
+    <section class="view view-loupe" id="view-loupe" aria-label="Lupa">
+      <div class="lp-main" id="lp-main">
+        <div class="lp-frame" id="lp-frame">
+          <img class="lp-img" id="lp-img" alt="" draggable="false">
+          <div class="lp-faces" id="lp-faces"></div>
+        </div>
+        <div class="lp-zoom" id="lp-zoom" hidden><img id="lp-zimg" alt="" draggable="false"></div>
+        <div class="lp-chip lp-chip-zoom" id="lp-zchip" hidden></div>
+        <div class="lp-pos" id="lp-pos"></div>
+        <button class="lp-nav lp-prev" id="lp-prev" aria-label="Foto anterior"><svg><use href="#i-left"/></svg></button>
+        <button class="lp-nav lp-next" id="lp-next" aria-label="Próxima foto"><svg><use href="#i-right"/></svg></button>
+      </div>
+      <aside class="lp-side" id="lp-side" aria-label="Detalhes da foto"></aside>
+      <div class="film" id="film" aria-label="Tira de miniaturas"></div>
+    </section>
+
+    <section class="view view-compare" id="view-compare" aria-label="Comparar">
+      <div class="cmp" id="cmp"></div>
+    </section>
+  </main>
+
+  <footer class="statusbar">
+    <span id="status-left"></span>
+    <span id="status-right" class="status-keys"></span>
+  </footer>
+
+  <section class="home" id="home" aria-label="Abrir projeto">
+    <div class="home-inner">
+      <div class="home-brand">
+        <img class="home-logo" id="home-logo" src="/assets/logo.svg" alt="" width="64" height="64">
+        <div>
+          <h1 class="home-title">Decup</h1>
+          <p class="home-sub">Seleção de fotos com IA, no seu computador</p>
+        </div>
+      </div>
+
+      <div class="finder vf">
+        <form class="open-form" id="form-open">
+          <label class="fld-label" for="inp-path">Pasta das fotos</label>
+          <div class="open-row">
+            <input id="inp-path" type="text" spellcheck="false" autocomplete="off"
+                   placeholder="D:\Fotos\2026\Cliente\Projeto">
+            <button type="button" class="btn" id="btn-pick"><svg><use href="#i-folder"/></svg><span>Procurar…</span></button>
+          </div>
+          <p class="open-info" id="open-info" aria-live="polite"></p>
+          <div class="open-actions" id="open-actions">
+            <button type="submit" class="btn btn-primary" id="btn-review" hidden><svg><use href="#i-grid"/></svg><span>Revisar fotos</span></button>
+            <button type="button" class="btn btn-primary" id="btn-analyze" hidden><svg><use href="#i-play"/></svg><span>Analisar</span></button>
+            <button type="button" class="btn" id="btn-reanalyze" hidden title="Analisa as fotos novas da pasta e recalcula grupos e notas; as já analisadas são puladas e as suas decisões ficam"><svg><use href="#i-play"/></svg><span>Atualizar análise</span></button>
+          </div>
+        </form>
+
+        <div class="progress" id="progress" hidden>
+          <div class="prog-head">
+            <span class="prog-stage" id="prog-stage">Preparando…</span>
+            <span class="prog-pct" id="prog-pct"></span>
+          </div>
+          <div class="prog-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" id="prog-bar"><span id="prog-fill"></span></div>
+          <div class="prog-foot">
+            <span id="prog-time"></span>
+            <button class="link-btn" id="btn-cancel">Cancelar análise</button>
+          </div>
+          <pre class="prog-log" id="prog-log" hidden></pre>
+        </div>
+      </div>
+
+      <div class="recents" id="recents-wrap" hidden>
+        <h2 class="side-h">Recentes</h2>
+        <ul class="recents-list" id="recents"></ul>
+      </div>
+      <p class="home-note" id="home-note" hidden></p>
+    </div>
+  </section>
+</div>
+
+<dialog class="dlg" id="dlg-xmp" aria-labelledby="xmp-title">
+  <form method="dialog" class="dlg-body">
+    <h2 class="dlg-title" id="xmp-title">Exportar para o Lightroom (XMP)</h2>
+    <div id="xmp-content"></div>
+    <div class="dlg-actions">
+      <button value="cancel" class="btn btn-quiet" id="xmp-cancel">Cancelar</button>
+      <button value="ok" class="btn btn-primary" id="xmp-ok">Gravar XMP</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog class="dlg" id="dlg-copy" aria-labelledby="copy-title">
+  <form method="dialog" class="dlg-body">
+    <h2 class="dlg-title" id="copy-title">Copiar as escolhidas para uma pasta</h2>
+    <div id="copy-content"></div>
+    <div class="dlg-actions">
+      <button value="cancel" class="btn btn-quiet" id="copy-cancel">Cancelar</button>
+      <button value="ok" class="btn btn-primary" id="copy-ok">Copiar</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog class="dlg dlg-wide" id="dlg-help" aria-labelledby="help-title">
+  <form method="dialog" class="dlg-body">
+    <h2 class="dlg-title" id="help-title">Atalhos do teclado</h2>
+    <div id="help-content"></div>
+    <div class="dlg-actions"><button value="ok" class="btn btn-quiet">Fechar</button></div>
+  </form>
+</dialog>
+
+<div class="toasts" id="toasts" aria-live="polite"></div>
+</body>
+</html>

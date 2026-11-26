@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <title>Decup</title>
+  <!-- Marca do Decup: "D" geométrico com miolo âmbar marcado, dentro dos cantos de um visor. -->
+  <defs>
+    <linearGradient id="bg" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0" stop-color="#2C4C58"/>
+      <stop offset="0.55" stop-color="#173039"/>
+      <stop offset="1" stop-color="#0C171C"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.10"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FAF7F1"/>
+      <stop offset="1" stop-color="#DCD5C7"/>
+    </linearGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F8C766"/>
+      <stop offset="1" stop-color="#E6892B"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <rect x="16" y="16" width="480" height="480" rx="110" fill="url(#bg)"/>
+  <rect x="16" y="16" width="480" height="480" rx="110" fill="url(#sheen)"/>
+  <rect x="17" y="17" width="478" height="478" rx="109" fill="none" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="2"/>
+  <!-- cantos de visor -->
+  <g fill="none" stroke="#F4EFE6" stroke-opacity="0.42" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M98 150 V118 A20 20 0 0 1 118 98 H150"/>
+    <path d="M362 98 H394 A20 20 0 0 1 414 118 V150"/>
+    <path d="M414 362 V394 A20 20 0 0 1 394 414 H362"/>
+    <path d="M150 414 H118 A20 20 0 0 1 98 394 V362"/>
+  </g>
+  <g filter="url(#shadow)">
+    <!-- D -->
+    <path fill="url(#ink)" fill-rule="evenodd"
+          d="M152 140 H244 A116 116 0 0 1 244 372 H152 Z
+             M200 188 H244 A68 68 0 0 1 244 324 H200 Z"/>
+    <!-- miolo âmbar = foto escolhida -->
+    <path fill="url(#amber)" d="M210 198 H244 A58 58 0 0 1 244 314 H210 Z"/>
+    <path d="M226 258 L244 276 L276 238" fill="none" stroke="#13262D" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
